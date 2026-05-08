@@ -4,7 +4,7 @@
 A high-performance, client-side spreadsheet application built with React. This project implements a robust mathematical evaluation engine and a custom dependency tracking system to handle formula cascades, cycle detection, and direct data entry.
 
 ##  Live Demo
-*(Replace this line with your Vercel URL once deployed!)*
+https://infollion-spreadsheet-engine.vercel.app/
 
 ##  Core Features
 * **10x10 Interactive Grid:** Supports dynamic data entry, formula parsing, and raw text.
@@ -25,4 +25,8 @@ The application strictly separates visual components from pure mathematical logi
 1. **Clone the repository**
    ```bash
    git clone [https://github.com/08-charan/infollion-spreadsheet-engine.git](https://github.com/08-charan/infollion-spreadsheet-engine.git)
+<<<<<<< HEAD
    cd infollion-spreadsheet-engine
+=======
+   cd infollion-spreadsheet-engine
+>>>>>>> 057ab16 (docs: add live vercel link)
